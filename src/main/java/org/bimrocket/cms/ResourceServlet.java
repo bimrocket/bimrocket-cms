@@ -163,7 +163,8 @@ public class ResourceServlet extends HttpServlet
 
     if (key != null)
     {
-      resp.sendRedirect(req.getContextPath() + "/");
+      resp.sendRedirect(
+        req.getContextPath() + req.getServletPath() + req.getPathInfo());
       return;
     }
 
